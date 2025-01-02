@@ -1,8 +1,6 @@
-# Contributing to PynneX
+# 🎯 How to Contribute
 
-## 🎯 How to Contribute
-
-### Issue Guidelines
+## Issue Guidelines
 We use issue templates to streamline our issue management process. When creating a new issue, please select the most appropriate template:
 
 1. **🐛 Bug Report**
@@ -20,13 +18,9 @@ We use issue templates to streamline our issue management process. When creating
    - Check existing documentation first
    - Be specific about your question
 
-### Best Practices
+## Best Practices
 - Search existing issues before creating a new one
 - Follow the template structure
 - Include relevant code snippets when applicable
 - Be clear and concise
 - Add appropriate labels
-
-## 📝 Additional Resources
-- [PynneX Documentation](link-to-docs)
-- [Code of Conduct](link-to-coc)
