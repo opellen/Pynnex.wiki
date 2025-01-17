@@ -1,6 +1,6 @@
 # Welcome to PynneX Wiki
 
-PynneX is a pure-Python library for event-driven concurrency with signals/slots pattern, designed for async and multi-threaded environments.
+PynneX is a pure-Python library for event-driven concurrency with emitter/listener pattern, designed for async and multi-threaded environments.
 
 ## 🚀 Quick Navigation
 
@@ -12,7 +12,7 @@ PynneX is a pure-Python library for event-driven concurrency with signals/slots 
 ## 💡 Why PynneX?
 
 Modern Python applications often blend async I/O and multithreading. PynneX offers a **focused** approach:
-- Decorator-based signals and slots for clean, event-driven code
+- Decorator-based emitters and listeners for clean, event-driven code
 - Built-in **thread-safety**, so you don't manually deal with locks or queues
 - Easy background task handling via `@nx_with_worker`
 - Seamless integration with **asyncio**
