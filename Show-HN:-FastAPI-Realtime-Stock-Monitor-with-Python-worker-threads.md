@@ -1,4 +1,4 @@
-# Show HN: FastAPI Realtime Stock Monitor with Python worker threads (Demo Video Included)
+# Show HN: FastAPI Realtime Stock Monitor with Python worker threads
 
 I built a real-time stock monitoring demo that simulates market data streams to show how to handle multiple real-time updates in Python—without relying on complex dependencies like Celery.
 
